@@ -1,0 +1,22 @@
+bundle:
+  name: lb-app-swe
+
+sync:
+  include:
+    - .build
+
+artifacts:
+  default:
+    build: apx build
+
+resources:
+  apps:
+    lb-app-swe-app:
+      name: "lb-app-swe"
+      description: "lb-app-swe created with apx"
+      source_code_path: ./.build
+
+targets:
+  dev:
+    mode: development
+    default: true

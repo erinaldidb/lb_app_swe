@@ -1,0 +1,1 @@
+command: ["uvicorn", "lb_app_swe.backend.app:app", "--workers", "2"]
